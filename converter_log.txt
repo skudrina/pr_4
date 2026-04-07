@@ -1,0 +1,9 @@
+2026-04-08 00:19:19,059 | INFO | Конвертация завершена: /Users/h1kkar/Project/pr_4/converter_sample.json (json) -> /Users/h1kkar/Project/pr_4/converter_sample.csv (csv), строк таблицы: 3
+2026-04-08 00:19:19,109 | INFO | Конвертация завершена: /Users/h1kkar/Project/pr_4/converter_sample.json (json) -> /Users/h1kkar/Project/pr_4/converter_sample.txt (txt), строк таблицы: 3
+2026-04-08 00:19:36,304 | INFO | Конвертация завершена: /Users/h1kkar/Project/pr_4/converter_sample.txt (txt) -> /Users/h1kkar/Project/pr_4/roundtrip_from_txt.json (json), строк таблицы: 3
+2026-04-08 00:19:36,304 | INFO | Конвертация завершена: /Users/h1kkar/Project/pr_4/converter_sample.csv (csv) -> /Users/h1kkar/Project/pr_4/roundtrip_from_csv.json (json), строк таблицы: 3
+2026-04-08 00:20:34,848 | INFO | Конвертация завершена: /Users/h1kkar/Project/pr_4/converter_sample.json (json) -> /Users/h1kkar/Project/pr_4/converter_sample.csv (csv), строк таблицы: 3
+2026-04-08 00:20:34,851 | INFO | Конвертация завершена: /Users/h1kkar/Project/pr_4/converter_sample.txt (txt) -> /Users/h1kkar/Project/pr_4/roundtrip_from_txt.json (json), строк таблицы: 3
+2026-04-08 00:20:34,853 | INFO | Конвертация завершена: /Users/h1kkar/Project/pr_4/converter_sample.json (json) -> /Users/h1kkar/Project/pr_4/converter_sample.txt (txt), строк таблицы: 3
+2026-04-08 00:20:34,861 | INFO | Конвертация завершена: /Users/h1kkar/Project/pr_4/converter_sample.csv (csv) -> /Users/h1kkar/Project/pr_4/roundtrip_from_csv.json (json), строк таблицы: 3
+2026-04-08 00:21:00,459 | INFO | Конвертация завершена: /Users/h1kkar/Project/pr_4/converter_sample.txt (txt) -> /Users/h1kkar/Project/pr_4/roundtrip_from_txt.json (json), строк таблицы: 3
